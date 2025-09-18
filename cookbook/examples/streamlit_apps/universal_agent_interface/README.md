@@ -105,7 +105,7 @@ python load_knowledge.py
 执行以下命令来启动 Streamlit Web 服务器：
 
 ```bash
-streamlit run uagi_app/app.py
+streamlit run app.py
 ```
 
 应用现在应该在你的浏览器中打开，默认地址是 `http://localhost:8501`。
